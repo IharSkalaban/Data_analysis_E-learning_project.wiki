@@ -18,3 +18,5 @@
 
 ### The analysis was done in Python, the conclusions are in the file E-learning.ipynb.
 
+![1]([url=https://ibb.co/vdnp1hN][img]https://i.ibb.co/Ksvd6Dt/1.png[/img][/url])
+![2](https://ibb.co/vdnp1hN)
