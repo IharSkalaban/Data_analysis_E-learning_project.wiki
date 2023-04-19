@@ -16,7 +16,13 @@
 6. Build adapted student RFM clusters, for qualitative audience assessment.
 
 
-### The analysis was done in Python, the conclusions are in the file E-learning.ipynb.
 
-![1]([url=https://ibb.co/vdnp1hN][img]https://i.ibb.co/Ksvd6Dt/1.png[/img][/url])
-![2](https://ibb.co/vdnp1hN)
+
+### RFM Segmentation of Students
+![2](https://github.com/IharSkalaban/Data_analysis_E-learning_project/blob/main/2.png)
+
+
+![1](https://github.com/IharSkalaban/Data_analysis_E-learning_project/blob/main/1.png)
+
+
+## The analysis was done in Python, the conclusions are in the file E-learning.ipynb.
